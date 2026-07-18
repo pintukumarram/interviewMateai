@@ -1,7 +1,12 @@
 # InterviewMate
+<b>Home Page</b>
 <img width="1900" height="862" alt="image" src="https://github.com/user-attachments/assets/4ac41d6b-5ae0-4e7b-b4d3-592c18178562" />
 
 InterviewMate is a full-stack resume analysis and real face-to-face AI mock interview platform. It combines a React/Vite frontend with a Flask backend, PostgreSQL storage, JWT authentication, PDF resume parsing, Ollama-powered resume analysis, Ollama-powered interview question generation, speech-based interview flow, and AI evaluation.
+
+<img width="1901" height="871" alt="image" src="https://github.com/user-attachments/assets/b2443964-3026-4e8f-9bc3-49deddea5626" />
+
+<img width="1911" height="877" alt="image" src="https://github.com/user-attachments/assets/68754f86-29ef-4f42-927e-c6bb59a9c278" />
 
 ## Product Goal
 
