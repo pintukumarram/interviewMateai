@@ -1,0 +1,7 @@
+from flask import Blueprint
+
+interview_bp = Blueprint(
+    "interview",
+    __name__,
+    url_prefix="/api/interview"
+)

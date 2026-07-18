@@ -1,0 +1,13 @@
+folder_structure
+
+# Match .env in any directory
+**/.env
+.env
+
+# Match venv folders anywhere
+**/venv/
+venv/
+
+# Python cache files
+**/__pycache__/
+**/*.pyc
